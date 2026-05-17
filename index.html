@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-heading">Professional Resume Builder</h1>
+
+    <div class="container">
+
+        <div class="form-section">
+            <h2>Enter Resume Details</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label>Job Title</label>
+            <input type="text" id="jobTitle" placeholder="Example: Frontend Developer">
+
+            <label>Address</label>
+            <input type="text" id="address" placeholder="City, State, Country">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="example@gmail.com">
+
+            <label>Phone</label>
+            <input type="text" id="phone" placeholder="9876543210">
+
+            <label>Summary</label>
+            <textarea id="summary" placeholder="Write a short professional summary"></textarea>
+
+            <label>Professional Experience</label>
+            <textarea id="experience" placeholder="Company, role, duration, work details"></textarea>
+
+            <label>Education</label>
+            <textarea id="education" placeholder="Degree, college, year"></textarea>
+
+            <label>Technical Skills</label>
+            <textarea id="skills" placeholder="HTML, CSS, JavaScript, Firebase"></textarea>
+
+            <label>Additional Information</label>
+            <textarea id="additional" placeholder="Languages, certificates, achievements"></textarea>
+
+            <button type="button" id="generateBtn">Generate Resume</button>
+            <button type="button" id="saveBtn">Save Resume</button>
+            <button type="button" id="downloadBtn">Download PDF</button>
+        </div>
+
+        <div class="preview-section professional-template" id="resumePreview">
+
+            <div class="top-section">
+                <h2 id="previewName">YOUR NAME</h2>
+                <h4 id="previewJobTitle">JOB TITLE</h4>
+                <p>
+                    <span id="previewAddress">Your Address</span> |
+                    <span id="previewPhone">Phone</span> |
+                    <span id="previewEmail">Email</span>
+                </p>
+            </div>
+
+            <div class="resume-section">
+                <h3>SUMMARY</h3>
+                <p id="previewSummary">Your summary will appear here.</p>
+            </div>
+
+            <div class="resume-section">
+                <h3>PROFESSIONAL EXPERIENCE</h3>
+                <p id="previewExperience">Your experience will appear here.</p>
+            </div>
+
+            <div class="resume-section">
+                <h3>EDUCATION</h3>
+                <p id="previewEducation">Your education will appear here.</p>
+            </div>
+
+            <div class="resume-section">
+                <h3>TECHNICAL SKILLS</h3>
+                <p id="previewSkills">Your skills will appear here.</p>
+            </div>
+
+            <div class="resume-section">
+                <h3>ADDITIONAL INFORMATION</h3>
+                <p id="previewAdditional">Your additional info will appear here.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Built by Praveen
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
